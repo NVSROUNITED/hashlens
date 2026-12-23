@@ -1,0 +1,36 @@
+{
+  "name": "hashlens",
+  "version": "1.0.0",
+  "description": "Identify, create and check hashes, ciphers, encodings and keys in the browser",
+  "scripts": {
+    "test": "vitest run",
+    "dev": "vite",
+    "build": "tsc && vite build",
+    "preview": "vite preview"
+  },
+  "license": "MIT",
+  "dependencies": {
+    "@li0ard/gost341194": "^0.1.6",
+    "@li0ard/kupyna": "^0.1.4",
+    "@li0ard/kuznyechik": "^0.1.5",
+    "@li0ard/magma": "^0.2.0",
+    "@li0ard/streebog": "^0.2.6",
+    "@noble/ciphers": "^2.5.0",
+    "@noble/hashes": "^2.5.1",
+    "bcryptjs": "^3.0.3",
+    "crypto-api": "^0.8.5",
+    "crypto-js": "^4.2.0",
+    "preact": "^11.3.0"
+  },
+  "devDependencies": {
+    "@types/crypto-js": "^4.2.2",
+    "@types/node": "^26.6.12",
+    "playwright-core": "^1.66.1",
+    "typescript": "5.9",
+    "vite": "^8.4.5",
+    "vite-plugin-singlefile": "^2.3.4",
+    "vitest": "^5.1.2"
+  },
+  "type": "module",
+  "private": true
+}
